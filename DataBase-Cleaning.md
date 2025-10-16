@@ -1,5 +1,22 @@
 Welcome to the 25fa-dsc180a-team2 initial data cleaning wiki!
 
+PSQL Login from terminal
+```bash
+psql -h localhost -p 5432 -U postgres -d mimic
+```
+
+Some basic commands:
+
+Command | Purpose
+-- | --
+\l | List all databases
+\c mimic | Connect to a database
+\dt | List all tables in the current database
+\d admissions | Show structure (columns, types) of a table
+\q | Quit psql
+\? | Help menu
+\h SELECT | Get SQL syntax help on a command
+
 Export to csv:
 ```bash
 \copy (
