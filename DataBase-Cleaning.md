@@ -41,7 +41,7 @@ Export to csv:
     FROM patients p
     JOIN admissions a ON p.subject_id = a.subject_id
     JOIN icustays icu ON a.hadm_id = icu.hadm_id
-) TO '/home/ec2-user/mimic_cohort.csv' WITH CSV HEADER;
+) TO '~/mimic_cohort.csv' WITH CSV HEADER;
 ```
 
 on jupyter notebook:
