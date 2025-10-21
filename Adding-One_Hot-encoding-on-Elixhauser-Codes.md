@@ -38,7 +38,7 @@ WITH base AS (
 )
 SELECT
   *,
-  (EXTRACT(EPOCH FROM (dischtime - admittime)) / 86400.0) AS hosp_los_days,
+  (EXTRACT(EPOCH FROM (dischtime - admittime)) / 86400.0) AS hosp_los_days, # 86400 Seconds in a day
   CASE
     WHEN UPPER(admission_type) = 'ELECTIVE' THEN 'elective'
     ELSE 'non-elective'
