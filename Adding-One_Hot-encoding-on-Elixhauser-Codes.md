@@ -47,7 +47,7 @@ FROM base
 WHERE age_years BETWEEN 16 AND 90;
 ```
 
-#-- Step 3: Detailed ICD-9 Diagnoses with Titles (Yash)
+# -- Step 3: Detailed ICD-9 Diagnoses with Titles (Yash)
 ```bash
 DROP MATERIALIZED VIEW IF EXISTS mv_dx_detailed CASCADE;
 CREATE MATERIALIZED VIEW mv_dx_detailed AS
