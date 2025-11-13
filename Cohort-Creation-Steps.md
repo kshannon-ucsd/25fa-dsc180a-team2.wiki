@@ -9,18 +9,11 @@ This guide will prepare your environment, load the data, and run the pipeline sc
 1\. Database Setup & MIMIC Data Import (One-Time Prerequisite)
 --------------------------------------------------------------
 
-### Install PostgreSQL
+### Requirements
 
-Install PostgreSQL on your system if not already installed.
+MIMIC III Dataset folder
 
-### Create the Database
-
-`psql postgres
-CREATE DATABASE mimic;`
-
-Exit `psql` when done:
-
-`\q`
+See instructions for download [here](https://mimic.mit.edu/docs/gettingstarted/)
 
 ### Clone the Official MIMIC-III Code Repository
 
