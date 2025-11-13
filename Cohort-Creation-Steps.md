@@ -6,14 +6,22 @@ This guide will prepare your environment, load the data, and run the pipeline sc
 
 * * * * *
 
+🧰 Prerequisites
+----------------
+
+Before beginning, make sure you have the following installed and configured:
+
+| Tool | Description | Installation Link |
+| --- | --- | --- |
+| **PostgreSQL** | Relational database to host the MIMIC-III dataset | <https://www.postgresql.org/download/> |
+| **Git** | To clone repositories | <https://git-scm.com/downloads> |
+| **Pixi** | Environment and dependency manager | <https://pixi.sh> |
+| **Python 3.9+** | Used to run the pipeline scripts | <https://www.python.org/downloads/> |
+
+> ⚠️ You'll also need access to the **MIMIC-III CSV files (v1.4)**, which are available from [PhysioNet](https://physionet.org/content/mimiciii/1.4/) after completing the required data use agreement.
+
 1\. Database Setup & MIMIC Data Import (One-Time Prerequisite)
 --------------------------------------------------------------
-
-### Requirements
-
-MIMIC III Dataset folder
-
-See instructions for download [here](https://mimic.mit.edu/docs/gettingstarted/)
 
 ### Clone the Official MIMIC-III Code Repository
 
