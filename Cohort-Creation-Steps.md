@@ -93,7 +93,7 @@ Run the main pipeline script to create the analytic cohort and export it as CSV:
 
 Or run directly:
 
-`python scripts/create_cohort.py`
+`scripts/python/cohort_script.py`
 
 * * * * *
 
